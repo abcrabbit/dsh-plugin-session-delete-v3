@@ -18,5 +18,5 @@ https://raw.githubusercontent.com/abcrabbit/dsh-plugin-index/main/index.json
 
 ## 兼容性
 
-- DSH 0.2.2 系列（在 `0.2.2-rc.5` 上验证）
+- DSH 0.3.0 系列（在 `0.3.0-rc.1` 上验证）
 - 许可证：MIT
